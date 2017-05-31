@@ -1,6 +1,6 @@
 ## Random notes
 
-Shrinking the raspbian default image fails with: https://github.com/RevolutionPi/imagebakery/issues/1
+Shrinking the raspbian default image ~~~fails with: https://github.com/RevolutionPi/imagebakery/issues/1~~~ *has been fixed*
 
 Customizing the raspbian lite image fails because there's not enough space for the kernel built from https://github.com/RevolutionPi/kernelbakery.
 
